@@ -25,14 +25,16 @@ import {
 const profile = {
   name: "Edward Wang",
   initials: "EW",
-  role: "Robotics & controls engineer",
-  location: "La Jolla, CA · Open to robotics internships & research collabs",
+  role: "Robotics & AI engineer",
+  location: "San Diego, CA · M.S. ECE at UC San Diego · Graduating June 2027",
   tagline:
-    "ECE student building responsive, expressive robots — from perception and state estimation to control tuning and real-world hardware debugging.",
+    "I build robots that plan, check, and act.",
+  heroLine:
+    "M.S. student in Intelligent Systems, Robotics & Control at UC San Diego, working on humanoid planning in simulation, agentic AI for lab automation, and vision on real robot arms — with Python, PyTorch, MuJoCo, Isaac Sim, ROS and OpenCV.",
   bio: [
-    "I'm an Electrical and Computer Engineering student at UC San Diego focused on robotics, control systems, and intelligent physical systems. I'm continuing into the M.S. program in Intelligent Systems, Robotics & Control in Fall 2026.",
-    "My work sits at the seam between perception and motion: ROS/ROS2, robotic arm operation, sensor fusion, state estimation, and the long tail of bring-up problems that happen when simulation meets hardware — calibration, latency, drift, execution mismatch.",
-    "I like robots that feel considered. Outside of coursework I work in the Liangfang Zhang Lab on machine-learning support for drug-delivery research, and I previously interned at c12.ai building computer-vision-driven robotic-arm workflows for automated laboratory operations.",
+    "I'm an M.S. student in Electrical and Computer Engineering at UC San Diego, focused on Intelligent Systems, Robotics & Control, and I expect to graduate in June 2027. I finished my B.S. in Computer Engineering at UCSD in June 2026.",
+    "My recent work is humanoid planning in simulation: a closed-loop door-opening planner for a Unitree G1 in MuJoCo, and a study of whether a planner's improver can improve itself in Isaac Sim. I care about evaluations that can fail — held-out worlds, fixed baselines, and paired statistical tests.",
+    "In summer 2026 I interned at Bioyond Robotics, building an agentic experiment planner that turns open-ended research goals into robot actions checked in an NVIDIA digital twin. Before that, at c12.ai, I wrote vision code for liquid-volume estimation and calibrated cameras for AprilTag-guided pick-and-place on a physical arm.",
   ],
   email: "wanghanqing66@gmail.com",
   phone: "+1 (650) 537-7182",
@@ -50,7 +52,7 @@ const profile = {
     {
       year: "Sep 2024 — Jun 2026",
       org: "University of California, San Diego",
-      note: "B.S. Electrical and Computer Engineering",
+      note: "B.S. Computer Engineering",
     },
     {
       year: "Sep 2022 — May 2024",
@@ -60,51 +62,84 @@ const profile = {
   ],
   experience: [
     {
-      year: "Oct 2024 — Present",
+      year: "Jul 2026 — Aug 2026",
+      role: "Agentic AI Engineer Intern, AI for Science",
+      org: "Bioyond Robotics · Shanghai",
+      href: "https://www.bioyond.com/en/",
+      points: [
+        "Built a conversational experiment planner with DeepSeek Flash in a Python/FastAPI and React prototype. The planner asked follow-up questions to turn open-ended goals into experimental steps users could review.",
+        "Built a workflow that used a lab knowledge base to fill gaps in written procedures and, after user approval, translated the steps into an executable sequence of robot actions in JSON/YAML.",
+        "Ran the generated actions in an NVIDIA digital twin to verify that simulated lab equipment executed the steps in the intended order.",
+      ],
+    },
+    {
+      year: "Oct 2024 — May 2026",
       role: "Undergraduate Researcher",
       org: "Liangfang Zhang's Lab, UC San Diego",
-      note: "Applying machine-learning methods to support nanoparticle and cell-membrane selection for drug-delivery research, working alongside PhD researchers to reproduce and modify experimental workflows.",
+      href: "https://zhanggroup.ucsd.edu/",
+      points: [
+        "Maintained cell cultures for drug-delivery experiments, and developed a research interest in whether machine learning could help identify carrier coatings that speed drug transport in the body.",
+      ],
     },
     {
       year: "Jun 2024 — Aug 2024",
       role: "Engineering Intern",
-      org: "c12.ai · Pudong, Shanghai",
-      note: "Computer-vision-driven liquid measurement, ROS-based robotic-arm motion planning, dual-camera localization, and simulation-to-hardware iteration for automated lab operations.",
+      org: "c12.ai · Shanghai",
+      href: "https://www.c12.ai/en",
+      points: [
+        "Wrote Python/OpenCV code to estimate liquid volume in milliliters from the liquid surface position and two visible graduation marks on a test tube.",
+        "Tested readings on site with live images of partly obscured tubes and worn markings; separately tested a depth-based method that selected a tube mask by estimated length.",
+        "Calibrated wrist-mounted and overhead cameras to the robot arm and tested AprilTag-guided bottle pickup and placement on the physical robot, with vision and ROS control on a single workstation.",
+      ],
+    },
+  ],
+  research: [
+    {
+      title: "Medical Image Segmentation Is Now Just Another Coding Task",
+      role: "Co-author",
+      venue: "CVPR 2027 submission",
+      href: "https://arxiv.org/abs/2611.31673",
+    },
+    {
+      title: "PAVER: Turning Multi-LLM Agreement into Higher-Yield Biomedical Review Queues",
+      role: "Co-author",
+      venue: "ACL Rolling Review, October 2026 submission",
+    },
+  ],
+  leadership: [
+    {
+      role: "President",
+      org: "Chinese Engineering Society, UC San Diego",
+      note: "Led five departments with 70 active members and coordinated technical workshops and research talks with faculty and industry partners.",
     },
   ],
   skills: {
-    "Robotics & Controls": [
-      "ROS / ROS2",
-      "Motion control",
-      "Path planning",
-      "Robotic arm control",
-      "Sensor fusion",
-      "State estimation",
-      "Autonomous systems",
-    ],
-    Programming: ["Python", "C / C++", "MATLAB", "Java", "JavaScript", "Shell", "LaTeX"],
-    "Simulation & Modeling": ["Gazebo", "URDF", "Robotics simulation", "Virtual env. setup"],
-    "Hardware & Embedded": [
-      "Embedded systems",
-      "Digital logic design",
-      "Computer architecture",
-      "FPGA / SystemVerilog",
-      "Sensor integration",
-    ],
-    "AI & Perception": [
-      "Computer vision",
-      "OpenCV",
+    "Software Engineering": ["Python", "C / C++", "FastAPI", "NumPy", "Linux", "Git"],
+    "Machine Learning": [
       "PyTorch",
-      "TensorFlow",
-      "Scikit-learn",
-      "NumPy",
-      "Pandas",
+      "TorchScript inference",
+      "Offline model evaluation",
+      "Paired statistical tests",
     ],
-    Tools: ["Git", "Docker", "Linux / Ubuntu", "REST APIs", "Vim"],
+    "Generative AI": [
+      "DeepSeek Flash integration",
+      "Knowledge-base lookup",
+      "JSON / YAML workflow generation",
+    ],
+    "Robotics & Vision": [
+      "ROS",
+      "MuJoCo",
+      "Isaac Sim",
+      "OpenCV",
+      "Depth sensing",
+      "Camera calibration",
+      "AprilTag localization",
+    ],
+    Hardware: ["SystemVerilog", "FPGA", "Digital design"],
   },
   coursework: {
     "Robotics & AI":
-      "ECE 276A Sensing and Estimation in Robotics · ECE 276B Planning and Learning in Robotics · ECE 148 Introduction to Autonomous Vehicles · ECE 176 Deep Learning and Applications",
+      "ECE 276A Sensing and Estimation in Robotics · ECE 276B Planning and Learning in Robotics · ECE 276C and ECE 285 graduate projects (Fall 2026) · ECE 148 Introduction to Autonomous Vehicles · ECE 176 Deep Learning and Applications",
     "Computer Vision": "CSE 152A/B Introduction to Computer Vision",
     "Systems & Hardware":
       "ECE 111 Advanced Digital Design · CSE 141 Computer Architecture · CSE 141L Computer Architecture Project · CSE 140 Digital Systems Design",
@@ -118,8 +153,74 @@ const profile = {
 
 const projects = [
   {
-    id: "off-road-vehicle",
+    id: "g1-door-push",
     no: "01",
+    year: "2026",
+    title: "Closed-Loop Door Opening for a Unitree G1 Humanoid",
+    role: "Course project · Planning, learning & evaluation",
+    tags: ["Humanoid", "MuJoCo", "Planning"],
+    summary:
+      "A simulated Unitree G1 walks to a cabinet, pushes the door open and lets go. Changing the actions — rather than checking each one in a simulator preview — raised held-out success from 49% to 94%.",
+    cover: "from-neutral-900 via-neutral-700 to-neutral-400",
+    context: "UC San Diego · ECE 276C · Fall 2026 · Simulation",
+    overview:
+      "A planner can check each action before running it, or the actions themselves can be changed so they fail less often. I built both around a frozen AMO locomotion controller in MuJoCo and compared them on 300 environments neither method had seen.",
+    challenge:
+      "The baseline — A* to a stance, inverse kinematics for the hand, PD control and a scripted push — completed 148 of 300 tasks and collided on 144. A forward-dynamics preview removes collisions when its model is exact, but an unmodeled 5 N push on the pelvis erases that advantage.",
+    approach:
+      "A closed-loop planner uses the simulated robot pose, door angle and contact feedback after every action to choose the next move. I bypassed a fixed-height command in the default runtime by calling AMO inference directly at 50 Hz — a 0.65 m crouch command produced a measured pelvis height of 0.654 m. A learned model selects the door-push parameters from candidate settings; adding wrist pitch as a fourth parameter raised successes from 96 to 115 across the same 150 held-out tasks. Two diagnosed rules steer the walk to the door normal and shift the stance away from side obstacles.",
+    outcome:
+      "On the same 300 held-out environments, the final system completed 281 tasks (vs. 148) with 15 collisions (vs. 144), and 211 vs. 74 under an unknown 5 N push. Hypotheses, seeds and code were frozen beforehand; all four primary comparisons hold after Holm correction (p < .001).",
+    stack: ["Python", "MuJoCo", "TorchScript", "Unitree G1", "AMO controller", "A* / IK"],
+    links: [{ label: "Project page", href: "https://edwardwang66.github.io/g1-door-push/" }],
+    gallery: [],
+    media: {
+      type: "figures",
+      coverVideo: "/projects/g1-door-push/teaser.mp4",
+      files: [
+        {
+          src: "/projects/g1-door-push/system.png",
+          caption: "The planner loop, the three changes to the actions, and where a check attaches.",
+        },
+      ],
+    },
+  },
+  {
+    id: "planner-rsi-g1",
+    no: "02",
+    year: "2026",
+    title: "Recursive Self-Improvement for Humanoid Navigation Planning",
+    role: "Course project · Self-improving planners & evaluation",
+    tags: ["Humanoid", "Isaac Sim", "Self-improvement"],
+    summary:
+      "Can an improver that revises its own procedure build better planners for a simulated Unitree G1? Three designs, a strict test fixed in advance, and a measured negative result.",
+    cover: "from-slate-800 via-slate-600 to-slate-400",
+    context: "UC San Diego · ECE 285 · Fall 2026 · Isaac Sim",
+    overview:
+      "I built three designs in which an improver revises its own procedure for modifying a humanoid robot's planner, in procedurally generated worlds with a Unitree G1 and a frozen locomotion policy in Isaac Sim.",
+    challenge:
+      "A system that gets better over time may be improving itself recursively — or only accumulating data, searching more, or being engineered. The test, fixed before any experiment, required the revised improver's planner to beat the original improver and a hand-written baseline on new worlds, at equal memory and compute budgets.",
+    approach:
+      "I compared three self-revising methods — ordering planner configurations, learning feedback rules from logged choices, and choosing which motion options to calibrate — with the original planner improver. To make the comparison affordable, I built an offline evaluator from 2,428 simulated executions; on 80 validation outcomes it matched the simulator's ranking of four planners and achieved a Brier score of 0.154 versus 0.250 for the nominal model.",
+    outcome:
+      "None of the three methods met the preset test against both the original improver and the hand-written baseline. Two adaptations held up on fresh worlds — two hand-written feedback rules raised success from 13 to 16 of 20 — and the report measures why a recursive gain stays below what this setup can detect.",
+    stack: ["Python", "Isaac Sim", "Isaac Lab", "Unitree G1", "Statistical testing"],
+    links: [{ label: "Project page", href: "https://edwardwang66.github.io/planner-rsi-g1/" }],
+    gallery: [],
+    media: {
+      type: "figures",
+      coverImage: "/projects/planner-rsi-g1/arena.png",
+      files: [
+        {
+          src: "/projects/planner-rsi-g1/method_loop.png",
+          caption: "The loop under test: what a generation builds, how it produces its successor, and the fixed controls and gate.",
+        },
+      ],
+    },
+  },
+  {
+    id: "off-road-vehicle",
+    no: "03",
     year: "2025",
     title: "1/5 Scale Autonomous Off-Road Vehicle",
     role: "Autonomy stack · Sensing, planning & control",
@@ -155,30 +256,26 @@ const projects = [
   },
   {
     id: "lab-robotic-arm",
-    no: "02",
+    no: "04",
     year: "2024",
     title: "Vision-Guided Robotic Arm for Automated Lab Operations",
-    role: "Engineering Intern · Perception + motion integration",
+    role: "Engineering Intern · Vision & robot-arm integration",
     tags: ["Robotic arm", "Computer vision", "ROS"],
     summary:
-      "Computer-vision-based liquid measurement and dual-camera localization, integrated into ROS-based robotic-arm workflows at c12.ai.",
+      "Python/OpenCV liquid-volume estimation from test-tube graduation marks, and camera-to-arm calibration for AprilTag-guided pick-and-place on a physical robot at c12.ai.",
     cover: "from-stone-700 via-stone-500 to-stone-300",
-    context: "c12.ai · Pudong, Shanghai · Summer 2024",
+    context: "c12.ai · Shanghai · Summer 2024",
     overview:
-      "Three-month internship building the perception-to-motion glue for a lab-automation robotic arm. The goal was to make routine wet-lab operations — liquid handling, plate placement — repeatable without an operator in the loop.",
+      "Summer internship on vision for a lab-automation robot arm: reading liquid volumes from test tubes, and getting the arm to pick up and place bottles at specified locations.",
     challenge:
-      "Tie noisy real-world perception to precise robotic-arm motion under tight tolerances. Latency between perception and execution, fixed-vs-arm-mounted camera disagreement, and calibration drift all surfaced during hardware testing.",
+      "Real tubes are partly obscured and their markings are worn, so a reading that works on clean images can fail on site. Pick-and-place needs a wrist-mounted and an overhead camera that both agree with the arm's frame.",
     approach:
-      "Built a dual-camera localization pipeline combining a fixed overhead view with an arm-mounted camera for close-range pose refinement. Operated and tested the arm via ROS, debugging perception, planning, and execution stages together rather than in isolation. Recreated the cell in a virtual simulation environment so iteration didn't depend on hardware availability.",
+      "Wrote Python/OpenCV code that estimates volume in milliliters from the liquid surface position and two visible graduation marks, and separately tested a depth-based method that selects a tube mask by estimated length. Calibrated the wrist-mounted and overhead cameras to the arm and tested AprilTag-guided bottle pickup and placement; vision and ROS control ran on a single workstation.",
     outcome:
-      "Improved positioning accuracy on automated lab tasks and a documented sim-to-hardware workflow for new operators. Wrote up failure modes (calibration, localization error, execution mismatch, perception-motion latency) as an internal debugging guide.",
-    stack: ["ROS", "Python", "OpenCV", "URDF", "Gazebo-style sim", "Robotic arm"],
-    links: [],
-    gallery: [
-      "from-amber-100 to-stone-100",
-      "from-neutral-400 to-neutral-200",
-      "from-stone-300 to-stone-100",
-    ],
+      "Tested volume readings on site with live images of partly obscured tubes and worn markings, and ran AprilTag-guided pickup and placement at specified locations on the physical robot.",
+    stack: ["Python", "OpenCV", "ROS", "AprilTag", "Camera calibration", "Depth sensing"],
+    links: [{ label: "c12.ai", href: "https://www.c12.ai/en" }],
+    gallery: [],
     media: {
       type: "mixed",
       coverImage: "/c12.ai/1.JPG",
@@ -190,7 +287,7 @@ const projects = [
   },
   {
     id: "state-estimation",
-    no: "03",
+    no: "05",
     year: "2025",
     title: "Sensing and State Estimation in Robotics",
     role: "Course project · Estimation algorithms",
@@ -225,35 +322,8 @@ const projects = [
     },
   },
   {
-    id: "drug-delivery-ml",
-    no: "04",
-    year: "2024 — Now",
-    title: "ML-Supported Nanoparticle & Cell-Membrane Selection",
-    role: "Undergraduate Researcher",
-    tags: ["Applied ML", "Research", "Drug delivery"],
-    summary:
-      "Machine-learning methods supporting nanoparticle and cell-membrane selection for drug-delivery research in the Liangfang Zhang Lab.",
-    cover: "from-stone-800 via-stone-600 to-stone-400",
-    context: "Liangfang Zhang's Lab · UC San Diego",
-    overview:
-      "Ongoing undergraduate research at the intersection of nanomedicine and applied ML. The lab develops biomimetic nanoparticles; I work on the data-driven side of choosing membrane–particle combinations.",
-    challenge:
-      "Make data-driven recommendations in a domain where datasets are small, experiments are slow, and validation has to round-trip through real lab work.",
-    approach:
-      "Collaborate with PhD researchers to reproduce and adapt experimental workflows so the ML side stays grounded in what the wet-lab can actually validate. Iterate on candidate selection with experimental constraints in the loop rather than as an afterthought.",
-    outcome:
-      "Ongoing project; contributing to a multidisciplinary team across engineering, biology, and data-driven optimization.",
-    stack: ["Python", "Scikit-learn", "PyTorch", "Pandas", "Jupyter"],
-    links: [],
-    gallery: [
-      "from-rose-100 to-stone-50",
-      "from-stone-200 to-stone-50",
-      "from-orange-100 to-amber-50",
-    ],
-  },
-  {
     id: "planning-control",
-    no: "05",
+    no: "06",
     year: "2025",
     title: "Planning and Learning in Robotics",
     role: "Course project · MDPs, planning & reinforcement learning",
@@ -324,7 +394,7 @@ const projects = [
   },
   {
     id: "embedded-digital",
-    no: "06",
+    no: "07",
     year: "2024 — 2025",
     title: "Embedded & Digital Control Systems",
     role: "Course projects · Hardware design",
@@ -429,9 +499,7 @@ function Home({ go }) {
               {profile.tagline}
             </h1>
             <p className="mt-8 text-neutral-500 max-w-xl text-base sm:text-lg leading-relaxed">
-              {profile.role}. Hands-on with ROS/ROS2, perception-to-motion
-              integration, sensor fusion, and the messy parts of moving from
-              simulation to hardware.
+              {profile.heroLine}
             </p>
             <div className="mt-10 flex flex-wrap items-center gap-3">
               <button
@@ -484,7 +552,7 @@ function Home({ go }) {
             Selected work
           </h2>
           <span className="text-xs text-neutral-400">
-            {projects.length} projects · Robotics, controls, perception
+            {projects.length} projects · Robotics, ML, perception
           </span>
         </div>
         <ul className="divide-y divide-neutral-200">
@@ -525,12 +593,20 @@ function Home({ go }) {
         </ul>
       </section>
 
+      {/* Research */}
+      <section className="border-t border-neutral-200 pt-12 pb-20">
+        <h2 className="text-xs uppercase tracking-[0.2em] text-neutral-500 mb-8">
+          Research
+        </h2>
+        <ResearchList />
+      </section>
+
       {/* Footer CTA */}
       <section className="border-t border-neutral-200 py-20">
         <div className="max-w-2xl">
           <h3 className="font-serif text-2xl sm:text-3xl text-neutral-900 leading-tight">
-            Looking for a robotics or controls intern who can take a system from
-            simulation to hardware? Let's talk.
+            Working on robotics or machine learning? I graduate in June 2027 and
+            I'm happy to talk about roles and research.
           </h3>
           <a
             href={`mailto:${profile.email}`}
@@ -609,7 +685,18 @@ function ProjectDetail({ id, go }) {
       </header>
 
       {/* Cover */}
-      {project.media?.coverImage ? (
+      {project.media?.coverVideo ? (
+        <video
+          src={project.media.coverVideo}
+          autoPlay
+          muted
+          loop
+          playsInline
+          controls
+          preload="metadata"
+          className="mt-12 aspect-[16/9] w-full rounded-lg object-contain bg-black"
+        />
+      ) : project.media?.coverImage ? (
         <img
           src={project.media.coverImage}
           alt="Project cover"
@@ -701,8 +788,29 @@ function ProjectDetail({ id, go }) {
       {project.media && (
         <section className="mt-16">
           <div className="text-xs uppercase tracking-[0.2em] text-neutral-500 mb-8">
-            {project.media.type === "pdfs" ? "Research Reports" : "Project Documentation"}
+            {project.media.type === "pdfs"
+              ? "Research Reports"
+              : project.media.type === "figures"
+              ? "Figures"
+              : "Project Documentation"}
           </div>
+
+          {project.media.type === "figures" && (
+            <div className="space-y-10">
+              {project.media.files.map((f, i) => (
+                <figure key={i}>
+                  <img
+                    src={f.src}
+                    alt={f.caption}
+                    className="w-full max-h-[640px] object-contain rounded-md border border-neutral-200 bg-white"
+                  />
+                  <figcaption className="mt-3 text-sm text-neutral-500">
+                    {f.caption}
+                  </figcaption>
+                </figure>
+              ))}
+            </div>
+          )}
 
           {project.media.type === "images" && (
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
@@ -872,6 +980,34 @@ function ProjectDetail({ id, go }) {
   );
 }
 
+function ResearchList() {
+  return (
+    <ul className="divide-y divide-neutral-200">
+      {profile.research.map((r) => (
+        <li key={r.title} className="py-5 first:pt-0 grid grid-cols-1 sm:grid-cols-12 gap-2 sm:gap-6">
+          <div className="sm:col-span-8">
+            {r.href ? (
+              <a
+                href={r.href}
+                target="_blank"
+                rel="noreferrer"
+                className="group font-serif text-lg text-neutral-900 leading-snug hover:text-neutral-600 transition"
+              >
+                {r.title}
+                <ArrowUpRight className="inline w-4 h-4 ml-1 -mt-0.5 text-neutral-400 group-hover:text-neutral-900 transition" />
+              </a>
+            ) : (
+              <span className="font-serif text-lg text-neutral-900 leading-snug">{r.title}</span>
+            )}
+            <div className="mt-1 text-sm text-neutral-500">{r.role}</div>
+          </div>
+          <div className="sm:col-span-4 sm:text-right text-sm text-neutral-500">{r.venue}</div>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
 function Meta({ label, value }) {
   return (
     <div>
@@ -998,10 +1134,61 @@ function About() {
                 <div className="col-span-12 sm:col-span-8">
                   <div className="font-serif text-xl text-neutral-900">
                     {e.role}
-                    <span className="text-neutral-500"> · {e.org}</span>
                   </div>
-                  <p className="mt-1 text-neutral-600">{e.note}</p>
+                  <div className="mt-0.5 text-neutral-500">
+                    {e.href ? (
+                      <a
+                        href={e.href}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="inline-flex items-center gap-1 hover:text-neutral-900 transition"
+                      >
+                        {e.org} <ArrowUpRight className="w-3.5 h-3.5" />
+                      </a>
+                    ) : (
+                      e.org
+                    )}
+                  </div>
+                  <ul className="mt-3 space-y-2 text-neutral-600 leading-relaxed list-disc pl-5 marker:text-neutral-300">
+                    {e.points.map((pt, i) => (
+                      <li key={i}>{pt}</li>
+                    ))}
+                  </ul>
                 </div>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      {/* Research */}
+      <section className="py-16 border-b border-neutral-200">
+        <div className="grid grid-cols-1 sm:grid-cols-12 gap-8">
+          <div className="sm:col-span-3">
+            <div className="text-xs uppercase tracking-[0.2em] text-neutral-500">
+              Research
+            </div>
+          </div>
+          <div className="sm:col-span-9">
+            <ResearchList />
+          </div>
+        </div>
+      </section>
+
+      {/* Leadership */}
+      <section className="py-16 border-b border-neutral-200">
+        <div className="grid grid-cols-1 sm:grid-cols-12 gap-8">
+          <div className="sm:col-span-3">
+            <div className="text-xs uppercase tracking-[0.2em] text-neutral-500">
+              Leadership
+            </div>
+          </div>
+          <ul className="sm:col-span-9 space-y-6">
+            {profile.leadership.map((l) => (
+              <li key={l.org}>
+                <div className="font-serif text-xl text-neutral-900">{l.role}</div>
+                <div className="mt-0.5 text-neutral-500">{l.org}</div>
+                <p className="mt-2 text-neutral-600 leading-relaxed">{l.note}</p>
               </li>
             ))}
           </ul>
