@@ -7,6 +7,6 @@ import "./index.css";
 createRoot(document.getElementById("root")).render(
   <React.StrictMode>
     <Portfolio />
-    <Analytics />
+    {__VERCEL_ANALYTICS__ ? <Analytics /> : null}
   </React.StrictMode>
 );
