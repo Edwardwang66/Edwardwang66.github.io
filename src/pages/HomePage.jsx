@@ -1,64 +1,9 @@
 import { ArrowDownRight, ArrowUpRight } from "lucide-react";
 import CurryCompanion from "../components/CurryCompanion.jsx";
 import Portrait from "../components/Portrait.jsx";
+import ProjectArchive from "../components/ProjectArchive.jsx";
 import SocialLinks from "../components/SocialLinks.jsx";
-import WorkWall from "../components/WorkWall.jsx";
-import { profile, projects, wallFilters } from "../data/portfolio.js";
-
-function AtAGlance({ featuredCount }) {
-  const published = profile.research.filter((paper) => paper.published).length;
-  const withDemos = projects.filter((project) => project.wall.media).length;
-  const items = [
-    { value: "M.S. ’27", label: "ECE · Robotics & Control, UC San Diego" },
-    {
-      value: String(featuredCount),
-      label: "robotics & AI internships",
-      href: "#selected-experience",
-    },
-    {
-      value: String(profile.research.length),
-      label: `papers · ${published} published`,
-      href: profile.scholar,
-      external: true,
-    },
-    {
-      value: String(projects.length),
-      label: `projects · ${withDemos} with demos`,
-      href: "#selected-work",
-    },
-  ];
-
-  return (
-    <dl className="at-a-glance" aria-label="At a glance">
-      {items.map((item) => {
-        const body = (
-          <>
-            <dt className="font-serif">{item.value}</dt>
-            <dd>
-              {item.label}
-              {item.href ? <ArrowUpRight aria-hidden="true" /> : null}
-            </dd>
-          </>
-        );
-        return item.href ? (
-          <a
-            key={item.label}
-            className="glance-item"
-            href={item.href}
-            target={item.external ? "_blank" : undefined}
-            rel={item.external ? "noreferrer" : undefined}
-          >
-            {body}
-          </a>
-        ) : (
-          <div key={item.label} className="glance-item">
-            {body}
-          </div>
-        );
-      })}
-    </dl>
-  );
-}
+import { profile, projects } from "../data/portfolio.js";
 
 export default function HomePage({ onOpenProject }) {
   const featuredExperience = profile.experience.filter(
@@ -87,24 +32,6 @@ export default function HomePage({ onOpenProject }) {
           <SocialLinks socials={profile.socials} />
         </div>
         <Portrait size="hero" />
-      </section>
-
-      <AtAGlance featuredCount={featuredExperience.length} />
-
-      <section
-        id="selected-work"
-        className="selected-work"
-        aria-labelledby="selected-work-title"
-      >
-        <div className="section-heading-row">
-          <h2 id="selected-work-title">Selected work</h2>
-          <p>{projects.length} projects</p>
-        </div>
-        <WorkWall
-          projects={projects}
-          filters={wallFilters}
-          onOpenProject={onOpenProject}
-        />
       </section>
 
       <section
@@ -136,10 +63,22 @@ export default function HomePage({ onOpenProject }) {
                 <p className="featured-experience-role">{record.role}</p>
                 <p className="featured-experience-location">{record.location}</p>
               </div>
-              <p className="featured-experience-note">{record.headline}</p>
+              <p className="featured-experience-note">{record.note}</p>
             </article>
           ))}
         </div>
+      </section>
+
+      <section
+        id="selected-work"
+        className="selected-work"
+        aria-labelledby="selected-work-title"
+      >
+        <div className="section-heading-row">
+          <h2 id="selected-work-title">Selected work</h2>
+          <p>{projects.length} projects</p>
+        </div>
+        <ProjectArchive projects={projects} onOpenProject={onOpenProject} />
       </section>
       <CurryCompanion />
     </main>

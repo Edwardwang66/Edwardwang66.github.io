@@ -3,7 +3,7 @@ import { socialIcons } from "../components/socialIcons.js";
 import { profile } from "../data/portfolio.js";
 import { ArrowUpRight } from "lucide-react";
 
-const existingSocialLabels = new Set(["GitHub", "LinkedIn", "Scholar", "Email"]);
+const existingSocialLabels = new Set(["GitHub", "LinkedIn", "Email"]);
 
 function SectionHeading({ id, children }) {
   return (
