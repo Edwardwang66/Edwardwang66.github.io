@@ -123,6 +123,12 @@ export const profile = {
   ],
   research: [
     {
+      title: "Bacterial Membrane Coating Potentiates Lipid Nanoparticles for mRNA Delivery",
+      role: "Co-author",
+      venue: "Nano Letters · 2025",
+      href: "https://doi.org/10.1021/acs.nanolett.5c04371",
+    },
+    {
       title: "Medical Image Segmentation Is Now Just Another Coding Task",
       role: "Co-author",
       venue: "CVPR 2027 submission",
@@ -713,7 +719,7 @@ const projectRecords = [
     approach:
       "Maintained cell cultures for the lab's drug-delivery experiments, working alongside PhD researchers on their experimental workflows.",
     outcome:
-      "Developed a research interest in whether machine learning could help identify carrier coatings that speed drug transport in the body.",
+      "Co-authored a 2025 Nano Letters paper from the lab on bacterial-membrane-coated lipid nanoparticles for mRNA delivery, and developed a research interest in whether machine learning could help identify carrier coatings that speed drug transport in the body.",
     stack: ["Cell culture", "Experimental workflows"],
     links: [{ label: "Zhang Lab", href: "https://zhanggroup.ucsd.edu/" }],
     homeEvidence: null,

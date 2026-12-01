@@ -219,6 +219,10 @@ describe("Original+ portfolio content", () => {
     ]);
     expect(profile.research.map(({ title, venue }) => ({ title, venue }))).toEqual([
       {
+        title: "Bacterial Membrane Coating Potentiates Lipid Nanoparticles for mRNA Delivery",
+        venue: "Nano Letters · 2025",
+      },
+      {
         title: "Medical Image Segmentation Is Now Just Another Coding Task",
         venue: "CVPR 2027 submission",
       },
@@ -227,7 +231,8 @@ describe("Original+ portfolio content", () => {
         venue: "ACL Rolling Review · October 2026 submission",
       },
     ]);
-    expect(profile.research[0].href).toBe("https://arxiv.org/abs/2611.31673");
+    expect(profile.research[0].href).toBe("https://doi.org/10.1021/acs.nanolett.5c04371");
+    expect(profile.research[1].href).toBe("https://arxiv.org/abs/2611.31673");
     expect(profile.leadership).toEqual([
       expect.objectContaining({
         org: "Chinese Engineering Society, UC San Diego",
