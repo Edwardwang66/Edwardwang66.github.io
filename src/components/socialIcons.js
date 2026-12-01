@@ -1,5 +1,6 @@
 import {
   Github,
+  GraduationCap,
   Instagram,
   Linkedin,
   Mail,
@@ -10,6 +11,7 @@ import DouyinMark from "./DouyinMark.jsx";
 export const socialIcons = {
   github: Github,
   linkedin: Linkedin,
+  scholar: GraduationCap,
   mail: Mail,
   instagram: Instagram,
   douyin: DouyinMark,

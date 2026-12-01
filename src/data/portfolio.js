@@ -37,6 +37,12 @@ export const profile = {
     },
     {
       kind: "link",
+      label: "Scholar",
+      href: "https://scholar.google.com/citations?user=DbwFu9EAAAAJ&hl=en",
+      icon: "scholar",
+    },
+    {
+      kind: "link",
       label: "Email",
       href: "mailto:wanghanqing66@gmail.com",
       icon: "mail",
@@ -94,6 +100,8 @@ export const profile = {
       location: "Pudong, Shanghai, China · On-site",
       website: "https://www.bioyond.com/en/",
       featured: true,
+      headline:
+        "An agentic experiment planner that turns open-ended research goals into robot actions, checked in an NVIDIA digital twin.",
       note:
         "Built a conversational experiment planner with DeepSeek Flash in a Python/FastAPI and React prototype that asks follow-up questions to turn open-ended goals into reviewable experimental steps. Used a lab knowledge base to fill gaps in written procedures, translated approved steps into executable robot actions in JSON/YAML, and verified their order in an NVIDIA digital twin.",
     },
@@ -111,11 +119,21 @@ export const profile = {
       location: "Pudong, Shanghai, China",
       website: "https://www.c12.ai/en",
       featured: true,
+      headline:
+        "Vision that reads liquid volumes off real test tubes, and camera-to-arm calibration for AprilTag pick-and-place.",
       note:
         "Wrote Python/OpenCV code to estimate liquid volume from the liquid surface and two visible graduation marks, tested it on site with partly obscured tubes and worn markings alongside a depth-based method, and calibrated wrist-mounted and overhead cameras to the arm for AprilTag-guided bottle pickup and placement on the physical robot.",
     },
   ],
+  scholar: "https://scholar.google.com/citations?user=DbwFu9EAAAAJ&hl=en",
   research: [
+    {
+      title: "Bacterial Membrane Coating Potentiates Lipid Nanoparticles for mRNA Delivery",
+      role: "Co-author",
+      venue: "Nano Letters · 2025",
+      href: "https://doi.org/10.1021/acs.nanolett.5c04371",
+      published: true,
+    },
     {
       title: "Medical Image Segmentation Is Now Just Another Coding Task",
       role: "Co-author",
@@ -707,7 +725,7 @@ const projectRecords = [
     approach:
       "Maintained cell cultures for the lab's drug-delivery experiments, working alongside PhD researchers on their experimental workflows.",
     outcome:
-      "Developed a research interest in whether machine learning could help identify carrier coatings that speed drug transport in the body.",
+      "Co-authored a 2025 Nano Letters paper from the lab on bacterial-membrane-coated lipid nanoparticles for mRNA delivery, and developed a research interest in whether machine learning could help identify carrier coatings that speed drug transport in the body.",
     stack: ["Cell culture", "Experimental workflows"],
     links: [{ label: "Zhang Lab", href: "https://zhanggroup.ucsd.edu/" }],
     homeEvidence: null,
@@ -903,7 +921,98 @@ const projectOrder = [
   "embedded-digital",
 ];
 
+export const wallFilters = [
+  { id: "all", label: "All work" },
+  { id: "humanoids", label: "Humanoids & planning" },
+  { id: "perception", label: "Perception & hardware" },
+  { id: "products", label: "Live products" },
+];
+
+// Home work-wall cards: one key number and one line per project, plus the
+// media that plays on hover. Full write-ups stay on each project page.
+const wallCards = {
+  "easy-a-radar": {
+    groups: ["products"],
+    span: 2,
+    blurb: "Grade history, instructors, schedules and degree requirements in one UCSD planning tool.",
+    metric: { value: "Live", label: "UCSD course-planning tool" },
+    media: { kind: "image", src: "/products/easy-a-radar.png", position: "center top" },
+  },
+  "stock-research-dashboard": {
+    groups: ["products"],
+    blurb: "A self-hosted research workbench for monitoring, analysis and notes.",
+    metric: { value: "5", label: "markets in one dashboard" },
+    media: { kind: "image", src: "/products/stock-research-dashboard.png", position: "left top" },
+  },
+  "g1-door-push": {
+    groups: ["humanoids"],
+    span: 2,
+    blurb: "A Unitree G1 walks to a cabinet and pushes the door open. Changing the actions beat checking them.",
+    metric: { value: "49% → 94%", label: "success on 300 held-out environments" },
+    media: {
+      kind: "video",
+      src: "/projects/g1-door-push/teaser.mp4",
+      poster: "/projects/g1-door-push/teaser-poster.jpg",
+    },
+  },
+  "planner-rsi-g1": {
+    groups: ["humanoids"],
+    blurb: "Can a planner's improver improve itself? A strict test, three designs, an honest answer.",
+    metric: { value: "2,428", label: "simulated runs behind the evaluator" },
+    media: { kind: "image", src: "/projects/planner-rsi-g1/arena.png", position: "60% center" },
+  },
+  "lab-robotic-arm": {
+    groups: ["perception"],
+    blurb: "Reading liquid volumes off real test tubes and guiding a lab arm with AprilTags.",
+    metric: { value: "Real arm", label: "vision + calibrated pick-and-place" },
+    media: {
+      kind: "video",
+      src: "/c12.ai/IMG_1671.mp4",
+      poster: "/c12.ai/IMG_1671-poster.jpg",
+    },
+  },
+  "planning-control": {
+    groups: ["humanoids"],
+    blurb: "Dijkstra on Door-Key task graphs, then Weighted A* through 3-D obstacle courses.",
+    metric: { value: "36 / 36", label: "random Door-Key maps solved" },
+    media: {
+      kind: "gif",
+      src: "/ece276b/pr2/gifs/E4_Single_Cube.gif",
+      poster: "/ece276b/pr2/posters/E4_Single_Cube.png",
+    },
+  },
+  "state-estimation": {
+    groups: ["perception"],
+    blurb: "IMU orientation, LiDAR SLAM, then stereo visual-inertial SLAM with an EKF.",
+    metric: { value: "3", label: "estimation systems, IMU to VI-SLAM" },
+    media: {
+      kind: "gif",
+      src: "/ece276a/gifs/pr2-lidar-slam.gif",
+      poster: "/ece276a/posters/pr2-lidar-slam.png",
+    },
+  },
+  "off-road-vehicle": {
+    groups: ["perception"],
+    blurb: "Camera, GNSS and actuation brought up as one loop on a field vehicle.",
+    metric: { value: "1/5 scale", label: "autonomy stack tested outdoors" },
+    media: { kind: "image", src: "/ece191/1.png", position: "center" },
+  },
+  "drug-delivery-ml": {
+    groups: [],
+    blurb: "Cell-culture work behind the lab's drug-delivery experiments.",
+    metric: { value: "Nano Letters", label: "2025 co-author · mRNA delivery" },
+    media: null,
+  },
+  "embedded-digital": {
+    groups: ["perception"],
+    blurb: "FSMs, datapaths and memory in SystemVerilog, verified down to the waveform.",
+    metric: { value: "RTL", label: "the layer under every robot" },
+    media: null,
+  },
+};
+
 export const projects = projectOrder.map((id, index) => ({
   ...projectRecords.find((project) => project.id === id),
   no: String(index + 1).padStart(2, "0"),
+  wall: wallCards[id],
 }));
