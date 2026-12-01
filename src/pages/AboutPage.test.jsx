@@ -33,7 +33,7 @@ describe("AboutPage", () => {
     );
     for (const value of [
       "Agentic AI Engineer Intern · AI for Science",
-      "Jul 2026 — Present",
+      "Jul 2026 — Aug 2026",
       "Pudong, Shanghai, China · On-site",
       profile.experience[0].note,
     ]) {
@@ -57,6 +57,25 @@ describe("AboutPage", () => {
       expect(screen.getByText(language.name)).toBeInTheDocument();
       expect(screen.getAllByText(language.level).length).toBeGreaterThan(0);
     }
+  });
+
+  it("lists research with its paper link and leadership after experience", () => {
+    const { container } = render(<AboutPage />);
+    const research = container.querySelector("#about-research");
+    const leadership = container.querySelector("#about-leadership");
+    for (const record of profile.research) {
+      expect(research).toHaveTextContent(record.title);
+      expect(research).toHaveTextContent(record.venue);
+    }
+    expect(
+      screen.getByRole("link", { name: /Medical Image Segmentation/ })
+    ).toHaveAttribute("href", "https://arxiv.org/abs/2611.31673");
+    expect(leadership).toHaveTextContent("Chinese Engineering Society, UC San Diego");
+    expect(leadership).toHaveTextContent("President");
+    const experience = container.querySelector("#about-experience");
+    expect(
+      experience.compareDocumentPosition(research) & Node.DOCUMENT_POSITION_FOLLOWING
+    ).toBeTruthy();
   });
 
   it("renders capabilities as semantic editorial text and keeps contact reachable", () => {

@@ -6,13 +6,13 @@ import { setMediaQuery } from "../test/setup.js";
 import ProjectArchive from "./ProjectArchive.jsx";
 
 describe("ProjectArchive", () => {
-  it("renders eight sibling trigger/panel pairs with exactly one open", () => {
+  it("renders ten sibling trigger/panel pairs with exactly one open", () => {
     setMediaQuery("(prefers-reduced-motion: reduce)", true);
     const { container } = render(
       <ProjectArchive projects={projects} onOpenProject={vi.fn()} />
     );
     const triggers = container.querySelectorAll("[data-project-trigger]");
-    expect(triggers).toHaveLength(8);
+    expect(triggers).toHaveLength(10);
     expect(
       [...triggers].filter(
         (trigger) => trigger.getAttribute("aria-expanded") === "true"

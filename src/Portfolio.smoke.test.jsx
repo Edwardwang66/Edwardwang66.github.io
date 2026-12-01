@@ -33,7 +33,7 @@ describe("portfolio baseline", () => {
     expect(
       screen.getByRole("heading", {
         level: 1,
-        name: "ML-Supported Nanoparticle & Cell-Membrane Selection",
+        name: "Drug-Delivery Research in the Zhang Lab",
       })
     ).toBeInTheDocument();
   });

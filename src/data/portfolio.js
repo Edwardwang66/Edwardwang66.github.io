@@ -2,24 +2,16 @@ export const profile = {
   name: "Edward Wang",
   initials: "EW",
   role: "Robotics, Agentic AI & AI for Science",
-  location: "Pudong, Shanghai · Agentic AI Engineer Intern at Bioyond Robotics",
+  location: "San Diego, CA · M.S. ECE at UC San Diego · Graduating June 2027",
   positioning: "Robotics · Agentic AI · AI for Science",
   tagline: "I build intelligent systems that carry intent into reliable execution.",
   aboutHeading:
     "I'm Edward Wang. I work across robotics, Agentic AI, and AI for Science.",
   heroCopy:
-    "Working across agentic scientific workflows, perception, planning, control and real hardware—where reliability, traceability and human oversight matter.",
-  currentPractice: {
-    year: "Jul 2026 — Present",
-    location: "Pudong, Shanghai, China · On-site",
-    org: "Bioyond Robotics",
-    role: "Agentic AI Engineer Intern · AI for Science",
-    note:
-      "Designing and developing an agentic AI platform for scientific workflow automation. Building modular planning, orchestration, validation and feedback mechanisms for executable, adaptive and auditable laboratory processes.",
-  },
+    "Working across humanoid planning, agentic scientific workflows, perception and real hardware—where reliability, traceability and human oversight matter.",
   bio: [
-    "I'm an Electrical and Computer Engineering graduate from UC San Diego, continuing into the M.S. program in Intelligent Systems, Robotics & Control in Fall 2026.",
-    "My work spans agentic scientific workflows, perception, planning, control, and the long tail of failures that appear when software meets physical systems—calibration, latency, drift, execution mismatch, and traceability.",
+    "I'm an M.S. student in Electrical and Computer Engineering at UC San Diego, focused on Intelligent Systems, Robotics & Control, and I expect to graduate in June 2027. I completed my B.S. in Computer Engineering at UCSD in June 2026.",
+    "My work spans humanoid planning in simulation, agentic scientific workflows, perception and control, and the long tail of failures that appear when software meets physical systems—calibration, latency, drift, execution mismatch, and traceability.",
     "I care about systems that are reliable enough to inspect, adapt, and hand to another person.",
   ],
   email: "wanghanqing66@gmail.com",
@@ -91,7 +83,7 @@ export const profile = {
     {
       year: "Sep 2024 — Jun 2026",
       org: "University of California, San Diego",
-      note: "B.S. Electrical and Computer Engineering",
+      note: "B.S. Computer Engineering",
     },
     {
       year: "Sep 2022 — May 2024",
@@ -101,20 +93,21 @@ export const profile = {
   ],
   experience: [
     {
-      year: "Jul 2026 — Present",
+      year: "Jul 2026 — Aug 2026",
       role: "Agentic AI Engineer Intern · AI for Science",
       org: "Bioyond Robotics",
       location: "Pudong, Shanghai, China · On-site",
       website: "https://www.bioyond.com/en/",
       featured: true,
       note:
-        "Contributing to an agentic AI platform for scientific workflow automation—building modular planning, orchestration, validation and feedback mechanisms that translate scientific intent into executable, verifiable and adaptive laboratory processes.",
+        "Built a conversational experiment planner with DeepSeek Flash in a Python/FastAPI and React prototype that asks follow-up questions to turn open-ended goals into reviewable experimental steps. Used a lab knowledge base to fill gaps in written procedures, translated approved steps into executable robot actions in JSON/YAML, and verified their order in an NVIDIA digital twin.",
     },
     {
-      year: "Oct 2024 — Present",
+      year: "Oct 2024 — May 2026",
       role: "Undergraduate Researcher",
       org: "Liangfang Zhang's Lab, UC San Diego",
-      note: "Applying machine-learning methods to support nanoparticle and cell-membrane selection for drug-delivery research, working alongside PhD researchers to reproduce and modify experimental workflows.",
+      website: "https://zhanggroup.ucsd.edu/",
+      note: "Maintained cell cultures for drug-delivery experiments, and developed a research interest in whether machine learning could help identify carrier coatings that speed drug transport in the body.",
     },
     {
       year: "Jun 2024 — Aug 2024",
@@ -124,49 +117,64 @@ export const profile = {
       website: "https://www.c12.ai/en",
       featured: true,
       note:
-        "Developed liquid-level measurement and dual-camera localization for ROS-based robotic manipulation, recreated the workcell in simulation, and debugged calibration, planning, latency and sim-to-hardware mismatches.",
+        "Wrote Python/OpenCV code to estimate liquid volume from the liquid surface and two visible graduation marks, tested it on site with partly obscured tubes and worn markings alongside a depth-based method, and calibrated wrist-mounted and overhead cameras to the arm for AprilTag-guided bottle pickup and placement on the physical robot.",
+    },
+  ],
+  research: [
+    {
+      title: "Medical Image Segmentation Is Now Just Another Coding Task",
+      role: "Co-author",
+      venue: "CVPR 2027 submission",
+      href: "https://arxiv.org/abs/2611.31673",
+    },
+    {
+      title: "PAVER: Turning Multi-LLM Agreement into Higher-Yield Biomedical Review Queues",
+      role: "Co-author",
+      venue: "ACL Rolling Review · October 2026 submission",
+    },
+  ],
+  leadership: [
+    {
+      org: "Chinese Engineering Society, UC San Diego",
+      role: "President",
+      note: "Led five departments with 70 active members and coordinated technical workshops and research talks with faculty and industry partners.",
     },
   ],
   skills: {
     "Agentic AI & Workflow Systems": [
-      "Agent workflows",
+      "DeepSeek Flash integration",
+      "Knowledge-base lookup",
+      "JSON / YAML workflow generation",
       "Planning and orchestration",
       "Validation and feedback loops",
-      "Traceability",
-      "Human oversight",
     ],
     "Robotics & Controls": [
       "ROS / ROS2",
-      "Motion control",
-      "Path planning",
+      "MuJoCo",
+      "Isaac Sim",
+      "Motion planning",
       "Robotic arm control",
-      "Sensor fusion",
       "State estimation",
-      "Autonomous systems",
+      "Sensor fusion",
     ],
-    Programming: ["Python", "C / C++", "MATLAB", "Java", "JavaScript", "Shell", "LaTeX"],
-    "Simulation & Modeling": ["Gazebo", "URDF", "Robotics simulation", "Virtual env. setup"],
+    "Machine Learning": [
+      "PyTorch",
+      "TorchScript inference",
+      "Offline model evaluation",
+      "Paired statistical tests",
+      "NumPy",
+    ],
+    Perception: ["OpenCV", "Depth sensing", "Camera calibration", "AprilTag localization"],
+    "Software Engineering": ["Python", "C / C++", "FastAPI", "React", "Linux", "Git"],
     "Hardware & Embedded": [
-      "Embedded systems",
+      "FPGA / SystemVerilog",
       "Digital logic design",
       "Computer architecture",
-      "FPGA / SystemVerilog",
-      "Sensor integration",
     ],
-    "AI & Perception": [
-      "Computer vision",
-      "OpenCV",
-      "PyTorch",
-      "TensorFlow",
-      "Scikit-learn",
-      "NumPy",
-      "Pandas",
-    ],
-    Tools: ["Git", "Docker", "Linux / Ubuntu", "REST APIs", "Vim"],
   },
   coursework: {
     "Robotics & AI":
-      "ECE 276A Sensing and Estimation in Robotics · ECE 276B Planning and Learning in Robotics · ECE 148 Introduction to Autonomous Vehicles · ECE 176 Deep Learning and Applications",
+      "ECE 276A Sensing and Estimation in Robotics · ECE 276B Planning and Learning in Robotics · ECE 276C and ECE 285 graduate projects (Fall 2026) · ECE 148 Introduction to Autonomous Vehicles · ECE 176 Deep Learning and Applications",
     "Computer Vision": "CSE 152A/B Introduction to Computer Vision",
     "Systems & Hardware":
       "ECE 111 Advanced Digital Design · CSE 141 Computer Architecture · CSE 141L Computer Architecture Project · CSE 140 Digital Systems Design",
@@ -359,6 +367,119 @@ const projectRecords = [
     moreEvidence: [],
   },
   {
+    id: "g1-door-push",
+    year: "Fall 2026",
+    title: "Closed-Loop Door Opening for a Unitree G1 Humanoid",
+    role: "Course project · Planning, learning & evaluation",
+    tags: ["Humanoid", "MuJoCo", "Closed-loop planning"],
+    summary:
+      "A simulated Unitree G1 walks to a cabinet, pushes the door open and lets go. Changing the actions—rather than checking each one in a simulator preview—raised held-out success from 49% to 94%.",
+    context: "UC San Diego · ECE 276C · Simulation",
+    overview:
+      "A planner can check each action before running it, or the actions themselves can be changed so they fail less often. I built both around a frozen AMO locomotion controller in MuJoCo and compared them on 300 environments neither method had seen.",
+    challenge:
+      "The baseline—A* to a stance, inverse kinematics for the hand, PD control and a scripted push—completed 148 of 300 tasks and collided on 144. A forward-dynamics preview removes collisions when its model is exact, but an unmodeled 5 N push on the pelvis erases that advantage.",
+    approach:
+      "Designed a closed-loop planner that uses the simulated robot pose, door angle and contact feedback after each action to select the next move. Bypassed a fixed-height command in the default runtime by calling AMO inference directly at 50 Hz—a 0.65 m crouch command produced a measured pelvis height of 0.654 m. A learned model selects door-push parameters from candidate settings; adding wrist pitch as a fourth parameter raised successes from 96 to 115 across the same 150 held-out tasks. Two diagnosed rules steer the walk to the door normal and shift the stance away from side obstacles.",
+    outcome:
+      "On the same 300 held-out environments, the final system completed 281 tasks (vs. 148) with 15 collisions (vs. 144), and 211 vs. 74 under an unknown 5 N push. Hypotheses, seeds and code were frozen beforehand; all four primary comparisons hold after Holm correction (p < .001).",
+    stack: ["Python", "MuJoCo", "TorchScript", "AMO controller", "A* / IK", "Paired statistical tests"],
+    links: [
+      { label: "Project page", href: "https://edwardwang66.github.io/g1-door-push/" },
+    ],
+    homeEvidence: {
+      kind: "image",
+      src: "/projects/g1-door-push/teaser-poster.jpg",
+      alt: "Simulated Unitree G1 beside a cabinet: the baseline collides while the final system holds the door open",
+      caption:
+        "The same held-out environment: the baseline collides; the final system holds the door at 27°.",
+      heading: "Changing the actions beat checking them: 148 → 281 of 300 held-out tasks.",
+      width: 1284,
+      height: 720,
+      role: "landscape",
+      fit: "cover",
+    },
+    leadEvidence: {
+      kind: "video",
+      src: "/projects/g1-door-push/teaser.mp4",
+      poster: "/projects/g1-door-push/teaser-poster.jpg",
+      caption:
+        "One held-out environment replayed at four times real speed. Left: the baseline collides and the run stops. Right: the final system opens the door and it stays open.",
+      width: 1284,
+      height: 720,
+      role: "landscape",
+    },
+    selectedEvidence: [
+      {
+        kind: "image",
+        src: "/projects/g1-door-push/system.png",
+        alt: "Planner loop diagram with navigation, manipulation, an optional check, and walk and push primitives",
+        caption: "The planner loop, the three changes to the actions, and where a check attaches.",
+        width: 1050,
+        height: 821,
+        role: "technical",
+      },
+    ],
+    moreEvidence: [],
+  },
+  {
+    id: "planner-rsi-g1",
+    year: "Fall 2026",
+    title: "Recursive Self-Improvement for Humanoid Navigation Planning",
+    role: "Course project · Self-improving planners & evaluation",
+    tags: ["Humanoid", "Isaac Sim", "Self-improvement"],
+    summary:
+      "Can an improver that revises its own procedure build better planners for a simulated Unitree G1? Three designs, a strict test fixed in advance, and a measured negative result.",
+    context: "UC San Diego · ECE 285 · Isaac Sim",
+    overview:
+      "I built three designs in which an improver revises its own procedure for modifying a humanoid robot's planner, in procedurally generated worlds with a Unitree G1 and a frozen locomotion policy in Isaac Sim.",
+    challenge:
+      "A system that gets better over time may be improving itself recursively—or only accumulating data, searching more, or being engineered. The test, fixed before any experiment, required the revised improver's planner to beat the original improver and a hand-written baseline on new worlds, at equal memory and compute budgets.",
+    approach:
+      "Compared three self-revising methods—ordering planner configurations, learning feedback rules from logged choices, and choosing which motion options to calibrate—with the original planner improver. Built an offline evaluator from 2,428 simulated executions; on 80 validation outcomes it matched the simulator's ranking of four planners and achieved a Brier score of 0.154 versus 0.250 for the nominal model.",
+    outcome:
+      "None of the three methods met the preset test against both the original improver and the hand-written baseline. Two adaptations held up on fresh worlds—two hand-written feedback rules raised success from 13 to 16 of 20—and the report measures why a recursive gain stays below what this setup can detect.",
+    stack: ["Python", "Isaac Sim", "Isaac Lab", "Unitree G1", "Offline evaluation", "Sign tests"],
+    links: [
+      { label: "Project page", href: "https://edwardwang66.github.io/planner-rsi-g1/" },
+    ],
+    homeEvidence: {
+      kind: "image",
+      src: "/projects/planner-rsi-g1/arena.png",
+      alt: "Unitree G1 humanoids following measured paths between obstacles toward green goal regions",
+      caption: "Logged G1 attempts in a procedurally generated world; green marks the goal regions.",
+      heading: "A test of recursive self-improvement that was allowed to fail.",
+      width: 1500,
+      height: 806,
+      role: "landscape",
+      fit: "cover",
+    },
+    leadEvidence: {
+      kind: "image",
+      src: "/projects/planner-rsi-g1/arena.png",
+      alt: "Unitree G1 humanoids following measured paths between obstacles toward green goal regions",
+      caption:
+        "The testbed: a Unitree G1 in Isaac Sim with a frozen locomotion policy. Blue: measured path; red crosses: selections that stalled.",
+      width: 1500,
+      height: 806,
+      role: "landscape",
+      fit: "contain",
+    },
+    selectedEvidence: [
+      {
+        kind: "image",
+        src: "/projects/planner-rsi-g1/method_loop.png",
+        alt: "Diagram of the self-improvement loop: ledger, build, program, planner, revision, successor, controls and gate",
+        caption:
+          "The loop under test: what a generation builds, how it produces its successor, and the fixed controls and gate.",
+        width: 1380,
+        height: 860,
+        role: "technical",
+      },
+    ],
+    moreEvidence: [],
+  },
+  {
     id: "off-road-vehicle",
     no: "01",
     year: "2025",
@@ -435,26 +556,26 @@ const projectRecords = [
     no: "02",
     year: "2024",
     title: "Vision-Guided Robotic Arm for Automated Lab Operations",
-    role: "Engineering Intern · Perception + motion integration",
+    role: "Engineering Intern · Vision & robot-arm integration",
     tags: ["Robotic arm", "Computer vision", "ROS"],
     summary:
-      "Computer-vision-based liquid measurement and dual-camera localization, integrated into ROS-based robotic-arm workflows at c12.ai.",
+      "Python/OpenCV liquid-volume estimation from test-tube graduation marks, and camera-to-arm calibration for AprilTag-guided pick-and-place on a physical robot at c12.ai.",
     context: "c12.ai · Pudong, Shanghai · Summer 2024",
     overview:
-      "Three-month internship building the perception-to-motion glue for a lab-automation robotic arm. The goal was to make routine wet-lab operations — liquid handling, plate placement — repeatable without an operator in the loop.",
+      "Summer internship on vision for a lab-automation robot arm: reading liquid volumes from test tubes, and getting the arm to pick up and place bottles at specified locations.",
     challenge:
-      "Tie noisy real-world perception to precise robotic-arm motion under tight tolerances. Latency between perception and execution, fixed-vs-arm-mounted camera disagreement, and calibration drift all surfaced during hardware testing.",
+      "Real tubes are partly obscured and their markings are worn, so a reading that works on clean images can fail on site. Pick-and-place needs a wrist-mounted and an overhead camera that both agree with the arm's frame.",
     approach:
-      "Built a dual-camera localization pipeline combining a fixed overhead view with an arm-mounted camera for close-range pose refinement. Operated and tested the arm via ROS, debugging perception, planning, and execution stages together rather than in isolation. Recreated the cell in a virtual simulation environment so iteration didn't depend on hardware availability.",
+      "Wrote Python/OpenCV code that estimates volume in milliliters from the liquid surface position and two visible graduation marks, and separately tested a depth-based method that selects a tube mask by estimated length. Calibrated the wrist-mounted and overhead cameras to the arm and tested AprilTag-guided bottle pickup and placement; vision and ROS control ran on a single workstation.",
     outcome:
-      "Improved positioning accuracy on automated lab tasks and a documented sim-to-hardware workflow for new operators. Wrote up failure modes (calibration, localization error, execution mismatch, perception-motion latency) as an internal debugging guide.",
-    stack: ["ROS", "Python", "OpenCV", "URDF", "Gazebo-style sim", "Robotic arm"],
+      "Tested volume readings on site with live images of partly obscured tubes and worn markings, and ran AprilTag-guided pickup and placement at specified locations on the physical robot.",
+    stack: ["Python", "OpenCV", "ROS", "AprilTag", "Camera calibration", "Depth sensing"],
     links: [],
     homeEvidence: {
       kind: "image",
       src: "/c12.ai/1-optimized.jpg",
       alt: "Robotic arms arranged around the automated laboratory workcell",
-      caption: "Dual-camera localization and liquid measurement in a physical lab workflow.",
+      caption: "Liquid-volume vision and camera-to-arm calibration in a physical lab workflow.",
       heading: "Vision translated into reliable arm motion.",
       width: 900,
       height: 1600,
@@ -487,7 +608,7 @@ const projectRecords = [
         kind: "video",
         src: "/c12.ai/IMG_1672.mp4",
         poster: "/c12.ai/1-optimized.jpg",
-        caption: "Robotic-arm execution after dual-camera pose refinement.",
+        caption: "Robotic-arm execution in the physical laboratory workcell.",
         width: 854,
         height: 480,
         role: "landscape",
@@ -576,23 +697,23 @@ const projectRecords = [
   {
     id: "drug-delivery-ml",
     no: "04",
-    year: "2024 — Now",
-    title: "ML-Supported Nanoparticle & Cell-Membrane Selection",
+    year: "Oct 2024 — May 2026",
+    title: "Drug-Delivery Research in the Zhang Lab",
     role: "Undergraduate Researcher",
-    tags: ["Applied ML", "Research", "Drug delivery"],
+    tags: ["Nanomedicine", "Wet lab", "Drug delivery"],
     summary:
-      "Machine-learning methods supporting nanoparticle and cell-membrane selection for drug-delivery research in the Liangfang Zhang Lab.",
+      "Undergraduate research supporting drug-delivery experiments in Liangfang Zhang's nanomedicine lab at UC San Diego.",
     context: "Liangfang Zhang's Lab · UC San Diego",
     overview:
-      "Ongoing undergraduate research at the intersection of nanomedicine and applied ML. The lab develops biomimetic nanoparticles; I work on the data-driven side of choosing membrane–particle combinations.",
+      "Undergraduate research in a lab that develops biomimetic nanoparticles for drug delivery.",
     challenge:
-      "Make data-driven recommendations in a domain where datasets are small, experiments are slow, and validation has to round-trip through real lab work.",
+      "Drug-delivery experiments depend on healthy, consistent cell cultures, and every round of validation runs through slow wet-lab work.",
     approach:
-      "Collaborate with PhD researchers to reproduce and adapt experimental workflows so the ML side stays grounded in what the wet-lab can actually validate. Iterate on candidate selection with experimental constraints in the loop rather than as an afterthought.",
+      "Maintained cell cultures for the lab's drug-delivery experiments, working alongside PhD researchers on their experimental workflows.",
     outcome:
-      "Ongoing project; contributing to a multidisciplinary team across engineering, biology, and data-driven optimization.",
-    stack: ["Python", "Scikit-learn", "PyTorch", "Pandas", "Jupyter"],
-    links: [],
+      "Developed a research interest in whether machine learning could help identify carrier coatings that speed drug transport in the body.",
+    stack: ["Cell culture", "Experimental workflows"],
+    links: [{ label: "Zhang Lab", href: "https://zhanggroup.ucsd.edu/" }],
     homeEvidence: null,
     leadEvidence: null,
     selectedEvidence: [],
@@ -776,6 +897,8 @@ const projectRecords = [
 const projectOrder = [
   "easy-a-radar",
   "stock-research-dashboard",
+  "g1-door-push",
+  "planner-rsi-g1",
   "lab-robotic-arm",
   "planning-control",
   "state-estimation",

@@ -87,6 +87,52 @@ export default function AboutPage() {
       </section>
 
       <section
+        id="about-research"
+        className="about-section"
+        aria-labelledby="about-research-title"
+      >
+        <SectionHeading id="about-research-title">Research</SectionHeading>
+        <div className="about-records">
+          {profile.research.map((record) => (
+            <article className="about-record experience-record" key={record.title}>
+              <p className="about-record-date">{record.venue}</p>
+              <div>
+                <h3 className="font-serif">
+                  {record.href ? (
+                    <a href={record.href} target="_blank" rel="noreferrer">
+                      {record.title} <ArrowUpRight aria-hidden="true" />
+                    </a>
+                  ) : (
+                    record.title
+                  )}
+                </h3>
+                <p className="about-record-role">{record.role}</p>
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section
+        id="about-leadership"
+        className="about-section"
+        aria-labelledby="about-leadership-title"
+      >
+        <SectionHeading id="about-leadership-title">Leadership</SectionHeading>
+        <div className="about-records">
+          {profile.leadership.map((record) => (
+            <article className="about-record experience-record" key={record.org}>
+              <p className="about-record-date">{record.role}</p>
+              <div>
+                <h3 className="font-serif">{record.org}</h3>
+                <p className="about-record-note">{record.note}</p>
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section
         id="about-capabilities"
         className="about-section"
         aria-labelledby="about-capabilities-title"

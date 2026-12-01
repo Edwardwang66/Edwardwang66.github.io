@@ -20,7 +20,7 @@ describe("Original+ portfolio content", () => {
       {
         org: "Bioyond Robotics",
         role: "Agentic AI Engineer Intern · AI for Science",
-        year: "Jul 2026 — Present",
+        year: "Jul 2026 — Aug 2026",
         location: "Pudong, Shanghai, China · On-site",
         website: "https://www.bioyond.com/en/",
       },
@@ -82,10 +82,12 @@ describe("Original+ portfolio content", () => {
     ]);
   });
 
-  it("puts two live products ahead of the c12.ai robotic arm and ECE 276B", () => {
+  it("puts two live products, then the humanoid projects, ahead of the c12.ai robotic arm and ECE 276B", () => {
     expect(projects.map((project) => project.id)).toEqual([
       "easy-a-radar",
       "stock-research-dashboard",
+      "g1-door-push",
+      "planner-rsi-g1",
       "lab-robotic-arm",
       "planning-control",
       "state-estimation",
@@ -94,7 +96,7 @@ describe("Original+ portfolio content", () => {
       "embedded-digital",
     ]);
     expect(
-      projects.slice(0, 4).map(({ id, no, year }) => ({ id, no, year }))
+      projects.slice(0, 6).map(({ id, no, year }) => ({ id, no, year }))
     ).toEqual([
       { id: "easy-a-radar", no: "01", year: "Jul 2026 — Present" },
       {
@@ -102,12 +104,30 @@ describe("Original+ portfolio content", () => {
         no: "02",
         year: "Jun 2026 — Present",
       },
-      { id: "lab-robotic-arm", no: "03", year: "2024" },
-      { id: "planning-control", no: "04", year: "Spring 2026" },
+      { id: "g1-door-push", no: "03", year: "Fall 2026" },
+      { id: "planner-rsi-g1", no: "04", year: "Fall 2026" },
+      { id: "lab-robotic-arm", no: "05", year: "2024" },
+      { id: "planning-control", no: "06", year: "Spring 2026" },
     ]);
     expect(projects.map(({ no }) => no)).toEqual([
-      "01", "02", "03", "04", "05", "06", "07", "08",
+      "01", "02", "03", "04", "05", "06", "07", "08", "09", "10",
     ]);
+    for (const [id, href] of [
+      ["g1-door-push", "https://edwardwang66.github.io/g1-door-push/"],
+      ["planner-rsi-g1", "https://edwardwang66.github.io/planner-rsi-g1/"],
+    ]) {
+      const project = projects.find((record) => record.id === id);
+      expect(project.links).toEqual([{ label: "Project page", href }]);
+      expect(project.homeEvidence.kind).toBe("image");
+      expect(project.leadEvidence).not.toBeNull();
+    }
+    expect(
+      projects.find(({ id }) => id === "g1-door-push").leadEvidence
+    ).toMatchObject({
+      kind: "video",
+      src: "/projects/g1-door-push/teaser.mp4",
+      poster: "/projects/g1-door-push/teaser-poster.jpg",
+    });
     expect(
       projects.slice(0, 2).map(({ id, role }) => ({ id, role }))
     ).toEqual([
@@ -189,6 +209,31 @@ describe("Original+ portfolio content", () => {
         .filter(Boolean)
         .every((evidence) => evidence.kind === "gif")
     ).toBe(true);
+  });
+
+  it("carries the resume's degrees, research, and leadership", () => {
+    expect(profile.education.slice(0, 2).map(({ note }) => note)).toEqual([
+      "M.S. Electrical and Computer Engineering — Intelligent Systems, Robotics & Control",
+      "B.S. Computer Engineering",
+    ]);
+    expect(profile.research.map(({ title, venue }) => ({ title, venue }))).toEqual([
+      {
+        title: "Medical Image Segmentation Is Now Just Another Coding Task",
+        venue: "CVPR 2027 submission",
+      },
+      {
+        title: "PAVER: Turning Multi-LLM Agreement into Higher-Yield Biomedical Review Queues",
+        venue: "ACL Rolling Review · October 2026 submission",
+      },
+    ]);
+    expect(profile.research[0].href).toBe("https://arxiv.org/abs/2611.31673");
+    expect(profile.leadership).toEqual([
+      expect.objectContaining({
+        org: "Chinese Engineering Society, UC San Diego",
+        role: "President",
+      }),
+    ]);
+    expect(profile).not.toHaveProperty("currentPractice");
   });
 
   it("caps selected evidence and normalizes every legacy media record", () => {

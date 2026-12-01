@@ -15,6 +15,8 @@ test("desktop archive stays single-open for pointer and keyboard", async ({ page
   ).toEqual([
     "easy-a-radar",
     "stock-research-dashboard",
+    "g1-door-push",
+    "planner-rsi-g1",
     "lab-robotic-arm",
     "planning-control",
     "state-estimation",

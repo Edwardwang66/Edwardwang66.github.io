@@ -20,7 +20,7 @@ describe("HomePage", () => {
 
     expect(
       screen.getByText(
-        "Pudong, Shanghai · Agentic AI Engineer Intern at Bioyond Robotics"
+        "San Diego, CA · M.S. ECE at UC San Diego · Graduating June 2027"
       )
     ).toBeInTheDocument();
     expect(
@@ -34,7 +34,7 @@ describe("HomePage", () => {
     ).toHaveAttribute("tabindex", "-1");
     expect(
       screen.getByText(
-        "Working across agentic scientific workflows, perception, planning, control and real hardware—where reliability, traceability and human oversight matter."
+        "Working across humanoid planning, agentic scientific workflows, perception and real hardware—where reliability, traceability and human oversight matter."
       )
     ).toBeInTheDocument();
 
@@ -79,7 +79,7 @@ describe("HomePage", () => {
 
     expect(records).toHaveLength(2);
     expect(records[0]).toHaveTextContent("Bioyond Robotics");
-    expect(records[0]).toHaveTextContent("Jul 2026 — Present");
+    expect(records[0]).toHaveTextContent("Jul 2026 — Aug 2026");
     expect(records[1]).toHaveTextContent("c12.ai");
     expect(records[1]).toHaveTextContent("Jun 2024 — Aug 2024");
     expect(
