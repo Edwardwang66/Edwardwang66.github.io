@@ -85,11 +85,6 @@ export const profile = {
       org: "University of California, San Diego",
       note: "B.S. Computer Engineering",
     },
-    {
-      year: "Sep 2022 — May 2024",
-      org: "Diablo Valley College",
-      note: "A.S. Computer Science",
-    },
   ],
   experience: [
     {

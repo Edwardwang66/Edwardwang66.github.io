@@ -212,7 +212,7 @@ describe("Original+ portfolio content", () => {
   });
 
   it("carries the resume's degrees, research, and leadership", () => {
-    expect(profile.education.slice(0, 2).map(({ note }) => note)).toEqual([
+    expect(profile.education.map(({ note }) => note)).toEqual([
       "M.S. Electrical and Computer Engineering — Intelligent Systems, Robotics & Control",
       "B.S. Computer Engineering",
     ]);
