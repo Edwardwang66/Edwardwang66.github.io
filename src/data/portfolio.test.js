@@ -234,6 +234,8 @@ describe("Original+ portfolio content", () => {
       }),
     ]);
     expect(profile).not.toHaveProperty("currentPractice");
+    expect(profile.skills["Robotics & Controls"]).toContain("Gazebo");
+    expect(profile.skills["Software Engineering"]).toContain("MATLAB");
   });
 
   it("caps selected evidence and normalizes every legacy media record", () => {

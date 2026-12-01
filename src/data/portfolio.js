@@ -147,6 +147,7 @@ export const profile = {
       "ROS / ROS2",
       "MuJoCo",
       "Isaac Sim",
+      "Gazebo",
       "Motion planning",
       "Robotic arm control",
       "State estimation",
@@ -160,7 +161,7 @@ export const profile = {
       "NumPy",
     ],
     Perception: ["OpenCV", "Depth sensing", "Camera calibration", "AprilTag localization"],
-    "Software Engineering": ["Python", "C / C++", "FastAPI", "React", "Linux", "Git"],
+    "Software Engineering": ["Python", "C / C++", "MATLAB", "FastAPI", "React", "Linux", "Git"],
     "Hardware & Embedded": [
       "FPGA / SystemVerilog",
       "Digital logic design",
