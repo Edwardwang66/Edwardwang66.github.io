@@ -58,12 +58,13 @@ describe("HomePage", () => {
     ).toEqual([
       "GitHub",
       "LinkedIn",
+      "Scholar",
       "Email",
       "Instagram",
       "Douyin",
       "RedNote",
     ]);
-    expect(within(heroSocials).getAllByRole("link")).toHaveLength(4);
+    expect(within(heroSocials).getAllByRole("link")).toHaveLength(5);
     expect(within(heroSocials).getAllByRole("button")).toHaveLength(2);
     expect(
       container.querySelector("#selected-experience").compareDocumentPosition(

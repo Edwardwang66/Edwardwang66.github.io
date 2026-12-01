@@ -383,7 +383,7 @@ a {
 .hero-socials {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px 22px;
+  gap: 8px 13px;
   margin: 22px 0 0;
   padding: 0;
   list-style: none;
@@ -400,8 +400,8 @@ a {
 }
 
 .hero-socials svg {
-  width: 20px;
-  height: 20px;
+  width: 18px;
+  height: 18px;
   flex: none;
 }
 
@@ -1015,9 +1015,19 @@ a {
 
   .hero-socials {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    column-gap: 12px;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    column-gap: 6px;
     row-gap: 8px;
+  }
+
+  .hero-socials :is(a, button) {
+    gap: 5px;
+    font-size: 12px;
+  }
+
+  .hero-socials svg {
+    width: 18px;
+    height: 18px;
   }
 
   .portrait[data-size="hero"] {

@@ -39,6 +39,7 @@ describe("Original+ portfolio content", () => {
     }))).toEqual([
       { label: "GitHub", kind: "link", icon: "github" },
       { label: "LinkedIn", kind: "link", icon: "linkedin" },
+      { label: "Scholar", kind: "link", icon: "scholar" },
       { label: "Email", kind: "link", icon: "mail" },
       { label: "Instagram", kind: "link", icon: "instagram" },
       { label: "Douyin", kind: "profile-card", icon: "douyin" },

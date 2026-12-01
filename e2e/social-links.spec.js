@@ -4,6 +4,7 @@ import { expectNoHorizontalOverflow } from "./helpers.js";
 const labels = [
   "GitHub",
   "LinkedIn",
+  "Scholar",
   "Email",
   "Instagram",
   "Douyin",
@@ -56,7 +57,7 @@ test("hero social rail keeps the approved order and native semantics", async ({
 
   const controls = page.locator(".hero-socials > li > :is(a, button)");
   await expect(controls).toHaveText(labels);
-  await expect(page.locator(".hero-socials > li > a")).toHaveCount(4);
+  await expect(page.locator(".hero-socials > li > a")).toHaveCount(5);
   await expect(page.locator(".hero-socials > li > button")).toHaveCount(2);
 
   const instagram = page.getByRole("link", { name: "Instagram" });
@@ -72,7 +73,7 @@ for (const viewport of [
   { width: 375, height: 667 },
   { width: 390, height: 844 },
 ]) {
-  test(`${viewport.width}px phone socials use an aligned three-column grid`, async ({
+  test(`${viewport.width}px phone socials use an aligned four-column grid`, async ({
     page,
   }) => {
     await page.setViewportSize(viewport);
@@ -87,7 +88,7 @@ for (const viewport of [
     for (let column = 0; column < 3; column += 1) {
       expect(
         Math.abs(
-          layout.controlLefts[column] - layout.controlLefts[column + 3]
+          layout.controlLefts[column] - layout.controlLefts[column + 4]
         )
       ).toBeLessThan(1);
     }

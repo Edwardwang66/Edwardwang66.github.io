@@ -33,6 +33,7 @@ for (const viewport of viewports) {
     ).toEqual([
       "GitHub",
       "LinkedIn",
+      "Scholar",
       "Email",
       "Instagram",
       "Douyin",

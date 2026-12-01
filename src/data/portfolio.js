@@ -37,6 +37,12 @@ export const profile = {
     },
     {
       kind: "link",
+      label: "Scholar",
+      href: "https://scholar.google.com/citations?user=DbwFu9EAAAAJ&hl=en",
+      icon: "scholar",
+    },
+    {
+      kind: "link",
       label: "Email",
       href: "mailto:wanghanqing66@gmail.com",
       icon: "mail",

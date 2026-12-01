@@ -22,13 +22,14 @@ it("renders four links and two disclosure buttons in approved order", () => {
   expect(controls.map((control) => control.textContent)).toEqual([
     "GitHub",
     "LinkedIn",
+    "Scholar",
     "Email",
     "Instagram",
     "Douyin",
     "RedNote",
   ]);
-  expect(controls.slice(0, 4).every((node) => node.tagName === "A")).toBe(true);
-  expect(controls.slice(4).every((node) => node.tagName === "BUTTON")).toBe(true);
+  expect(controls.slice(0, 5).every((node) => node.tagName === "A")).toBe(true);
+  expect(controls.slice(5).every((node) => node.tagName === "BUTTON")).toBe(true);
 
   expect(screen.getByRole("link", { name: "Instagram" })).toHaveAttribute(
     "href",
@@ -134,7 +135,7 @@ it("preserves a keyboard-owned disclosure across fine-pointer leave", async () =
   const douyin = screen.getByRole("button", { name: "Douyin" });
   const redNote = screen.getByRole("button", { name: "RedNote" });
 
-  for (const label of ["GitHub", "LinkedIn", "Email", "Instagram"]) {
+  for (const label of ["GitHub", "LinkedIn", "Scholar", "Email", "Instagram"]) {
     await user.tab();
     expect(screen.getByRole("link", { name: label })).toHaveFocus();
   }
@@ -159,7 +160,7 @@ it("restores the keyboard-owned disclosure after hovering another profile", asyn
   const douyin = screen.getByRole("button", { name: "Douyin" });
   const redNote = screen.getByRole("button", { name: "RedNote" });
 
-  for (const label of ["GitHub", "LinkedIn", "Email", "Instagram"]) {
+  for (const label of ["GitHub", "LinkedIn", "Scholar", "Email", "Instagram"]) {
     await user.tab();
     expect(screen.getByRole("link", { name: label })).toHaveFocus();
   }
@@ -185,7 +186,7 @@ it("restores the keyboard-owned disclosure after hovering a direct link", async 
   const github = screen.getByRole("link", { name: "GitHub" });
   const douyin = screen.getByRole("button", { name: "Douyin" });
 
-  for (const label of ["GitHub", "LinkedIn", "Email", "Instagram"]) {
+  for (const label of ["GitHub", "LinkedIn", "Scholar", "Email", "Instagram"]) {
     await user.tab();
     expect(screen.getByRole("link", { name: label })).toHaveFocus();
   }
@@ -206,7 +207,7 @@ it("opens on focus, switches on the other profile control, and closes outside", 
   const user = userEvent.setup();
   renderSocials();
 
-  for (const label of ["GitHub", "LinkedIn", "Email", "Instagram"]) {
+  for (const label of ["GitHub", "LinkedIn", "Scholar", "Email", "Instagram"]) {
     await user.tab();
     expect(screen.getByRole("link", { name: label })).toHaveFocus();
   }
